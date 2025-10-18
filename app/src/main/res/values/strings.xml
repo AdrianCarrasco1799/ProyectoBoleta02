@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ProyectoBoleta</string>
+
+    <string-array name="tipos_documento">
+        <item>TIPO DE DOCUMENTO</item>
+        <item>RUC</item>
+        <item>DNI</item>
+    </string-array>
+
+</resources>
